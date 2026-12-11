@@ -1,12 +1,12 @@
 {
   "user": "GSerejo",
-  "fetched_at": "2026-12-10T22:54:33+00:00",
-  "total": 506,
-  "current_streak": 19,
-  "longest_streak": 19,
+  "fetched_at": "2026-12-11T18:52:45+00:00",
+  "total": 570,
+  "current_streak": 20,
+  "longest_streak": 20,
   "best_day": {
-    "date": "2026-11-27",
-    "count": 40
+    "date": "2026-12-11",
+    "count": 49
   },
   "months": [
     {
@@ -59,7 +59,7 @@
     },
     {
       "month": "2026-12",
-      "total": 149
+      "total": 213
     }
   ],
   "days": [
@@ -595,7 +595,7 @@
     },
     {
       "date": "2026-03-23",
-      "level": 2,
+      "level": 1,
       "count": 12
     },
     {
@@ -1730,7 +1730,7 @@
     },
     {
       "date": "2026-11-05",
-      "level": 3,
+      "level": 2,
       "count": 23
     },
     {
@@ -1850,7 +1850,7 @@
     },
     {
       "date": "2026-11-29",
-      "level": 2,
+      "level": 1,
       "count": 12
     },
     {
@@ -1875,7 +1875,7 @@
     },
     {
       "date": "2026-12-04",
-      "level": 3,
+      "level": 2,
       "count": 21
     },
     {
@@ -1905,8 +1905,13 @@
     },
     {
       "date": "2026-12-10",
-      "level": 3,
-      "count": 25
+      "level": 4,
+      "count": 40
+    },
+    {
+      "date": "2026-12-11",
+      "level": 4,
+      "count": 49
     }
   ]
 }
