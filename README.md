@@ -12,7 +12,7 @@
 [**WinGlass**](https://winglass.com.br) · [Microsoft Store](https://apps.microsoft.com/detail/9NJP11JXN4S9) &nbsp;|&nbsp;
 [**App Remédios**](https://github.com/GSerejo/App-remedios) · [vídeo](https://www.youtube.com/watch?v=M813-sd0z9c) &nbsp;|&nbsp;
 [**clone-tabnews**](https://github.com/GSerejo/clone-tabnews) · [site](https://gserejo.com.br) &nbsp;|&nbsp;
-[**Curriculo**](https://github.com/GSerejo/Curriculo) · [site](https://gserejo.github.io/Curriculo/) &nbsp;|&nbsp;
+[**Curriculo**](https://github.com/GSerejo/Curriculo) · [site](https://gserejo.com.br/curriculo/) &nbsp;|&nbsp;
 [**365prints**](https://github.com/GSerejo/365prints) · [site](https://365prints.vercel.app)
 
 <br>
@@ -22,9 +22,9 @@
 <br>
 <br>
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-gserejo.github.io-0d1017?style=for-the-badge&logo=githubpages&logoColor=ff7a45)](https://gserejo.github.io/Curriculo/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-gserejo.com.br-0d1017?style=for-the-badge&logo=googlechrome&logoColor=ff7a45)](https://gserejo.com.br/curriculo/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_Serejo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielserejodev/)
 [![E-mail](https://img.shields.io/badge/E--mail-gabrielserejo21@gmail.com-4fd1c5?style=for-the-badge&logo=gmail&logoColor=0d1017)](mailto:gabrielserejo21@gmail.com)
-[![Currículo](https://img.shields.io/badge/Currículo-PDF-ff7a45?style=for-the-badge&logo=readthedocs&logoColor=0d1017)](https://gserejo.github.io/Curriculo/curriculo.pdf)
+[![Currículo](https://img.shields.io/badge/Currículo-PDF-ff7a45?style=for-the-badge&logo=readthedocs&logoColor=0d1017)](https://gserejo.com.br/curriculo/curriculo.pdf)
 
 </div>

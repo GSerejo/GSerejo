@@ -47,7 +47,7 @@ def rows(data: dict) -> list[tuple]:
         out.append(("gap",))
     out += [("sep",), ("pair", "PROJETOS", str(len(PROJECTS))), ("pair", "COMMITS 12 MESES", str(data["total"])),
             ("pair", "MELHOR DIA", f"{best['count']} em {best_date}"), ("pair", "MAIOR SEQUÊNCIA", f"{data['longest_streak']} dias"),
-            ("sep",), ("barcode",), ("center", "obrigado pela visita :)"), ("center", "gserejo.github.io/Curriculo")]
+            ("sep",), ("barcode",), ("center", "obrigado pela visita :)"), ("center", "gserejo.com.br/curriculo")]
     return out
 
 
