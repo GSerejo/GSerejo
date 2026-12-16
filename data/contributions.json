@@ -1,9 +1,9 @@
 {
   "user": "GSerejo",
-  "fetched_at": "2026-12-15T01:56:49+00:00",
-  "total": 776,
-  "current_streak": 23,
-  "longest_streak": 23,
+  "fetched_at": "2026-12-16T02:24:30+00:00",
+  "total": 794,
+  "current_streak": 24,
+  "longest_streak": 24,
   "best_day": {
     "date": "2026-12-12",
     "count": 102
@@ -59,7 +59,7 @@
     },
     {
       "month": "2026-12",
-      "total": 419
+      "total": 437
     }
   ],
   "days": [
@@ -1895,6 +1895,11 @@
     },
     {
       "date": "2026-12-15",
+      "level": 2,
+      "count": 18
+    },
+    {
+      "date": "2026-12-16",
       "level": 0,
       "count": 0
     }
